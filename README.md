@@ -78,6 +78,8 @@ Nigeria:                  https://mega.nz/file/TGBGlS4I#FPHW9owUNquJnUR2C4e7uoFc
 
 Niger:                    https://mega.nz/file/GGJSkLJb#cfBmcczipvfBQaUKRHLoMH0ewLGKShsPZa0WgDmyoWo
 
+Namibia:                  https://mega.nz/file/XGpjkKZa#7yG75K_v7Hzgw-cFtVQyEIjjXeHHyZD3tU_UF7nN_oY
+
 -------------------------------------------EAST ASIA------------------------------------------------
 
 Jordan:                    https://mega.nz/file/jDoEkDZY#CJ7koM3XtiLMHeQ2-o0CEmMGn-b3YWXey6Hr1GC3xBU
