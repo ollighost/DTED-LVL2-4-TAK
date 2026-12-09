@@ -1,5 +1,5 @@
 Please DONATE for my work 
-PayPal: https://www.payapal.me/ollighost 
+PayPal: https://www.paypal.me/ollighost 
 
 
 Here are the links to my collection of DTED LVL2 data
@@ -166,4 +166,4 @@ Australia:                https://mega.nz/file/LHwwXDba#r8DJW8b_AHvzhRsnW9rOH3Am
 
 
 Please DONATE for my work 
-PayPal: https://www.payapal.me/ollighost 
+PayPal: https://www.paypal.me/ollighost 
