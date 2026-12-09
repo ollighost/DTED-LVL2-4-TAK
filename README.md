@@ -1,5 +1,5 @@
 Please DONATE for my work 
-PayPal: ollighost@protonmail.com
+PayPal: https://www.payapal.me/ollighost 
 
 
 Here are the links to my collection of DTED LVL2 data
@@ -47,6 +47,8 @@ Island:                    https://mega.nz/file/POg0XR4J#VkE5zHoabTm3jwPhpf0hFI8
 Czechia:                   https://mega.nz/file/yLwyRSZJ#B4hVJs413kIAppbkbZnlhr1l9fJTTY_DfZHZuY0BAXg
 
 Cyprus:                    https://mega.nz/file/zO4XAZAZ#HzfUGAsBZbfRGJsoK7hYjWdqCxk-Oh6BDuYY6pGCloE
+
+Italy:                     https://mega.nz/file/uCx2zRSS#X69vSUCq8I-lu1CldTP-S0IiylPYrVwHImyIS7nXWAM
 
 --------------------------------------------AFRICA--------------------------------------------------
 
@@ -162,4 +164,4 @@ Australia:                https://mega.nz/file/LHwwXDba#r8DJW8b_AHvzhRsnW9rOH3Am
 
 
 Please DONATE for my work 
-PayPal: ollighost@protonmail.com
+PayPal: https://www.payapal.me/ollighost 
