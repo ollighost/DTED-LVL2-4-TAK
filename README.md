@@ -2,7 +2,7 @@ Please DONATE for my work
 PayPal: https://www.paypal.me/ollighost 
 
 
-Here are the links to my collection of DTED LVL2 data
+Here are the links to my collection of DTED LVL2 Data
 
 Download -> Unzip (Winrar/Winzip) -> copy the contents to Phone -> atak -> DTED folder
 
@@ -80,6 +80,14 @@ Niger:                    https://mega.nz/file/GGJSkLJb#cfBmcczipvfBQaUKRHLoMH0e
 
 Namibia:                  https://mega.nz/file/XGpjkKZa#7yG75K_v7Hzgw-cFtVQyEIjjXeHHyZD3tU_UF7nN_oY
 
+Sudan:                    https://mega.nz/file/aehV2K4D#b8y7-IMYLj3DBvCH8g8DiSuOxjVZ4NqORDIB0y0zAYc
+
+Congo:                    https://mega.nz/file/zWY1STqK#ROlXtsIG5X9vKv3q8tHuBWCSYS-sUUk0AGyksYRXfpg
+
+Sierra Leone:            https://mega.nz/file/jDxDAQhB#V4mLuLK66CxPME1uootp0z3BQ0j3TxWMReDl4m8BCZg
+
+
+
 -------------------------------------------EAST ASIA------------------------------------------------
 
 Jordan:                    https://mega.nz/file/jDoEkDZY#CJ7koM3XtiLMHeQ2-o0CEmMGn-b3YWXey6Hr1GC3xBU
@@ -97,6 +105,8 @@ Bangladesh:               https://mega.nz/file/iGwgyDyZ#2VBzaDG4Yl4mT4VvaBpYB2rk
 India:                    https://mega.nz/file/nPZlWApJ#NK7Dpfhu4GkR57QFrDXjXOO8ynG1i9EJ2XPmxcEWKUU
 
 Taiwan:                   https://mega.nz/file/XSxFmbzb#lI-hrj1hg3pYbRpxpXfwkBDtK-wnEJJn6q-O_KymeYc
+
+Afghanistan:              https://mega.nz/file/SS5XESDL#iA06AhRZCTxuntRv-ggwt_5uNfMwpBRWm9SNRkYLpD4
 
 --------------------------------------------NORTH AMERICA-------------------------------------------
 
@@ -155,6 +165,10 @@ Argentina:                https://mega.nz/file/bPIQTS7b#rjskxkFxOKjKWD2rs1FBbDik
 Colombia/Ecuador:         https://mega.nz/file/mXZUzZQb#-57CplpfRBCfz_a_Nfj5KX8QktPb5neQj4vd-WjIdbA
 
 Venezuela:                https://mega.nz/file/yGwnVLBK#KS9PdzeGTv6XnhHf3XP6KIoAxhxrpRFAnuMORbRA2Bk
+
+Guyana:                   https://mega.nz/file/3GIiwRbS#vmeNVsNlcd5qXKfAlZ3ce-epqRalWobWIY8AGcvxKYo
+
+Suriname:                https://mega.nz/file/6eoz1IyS#7ujwyP6S6Us6AITH8xgI6vFEtA7w1D2fCO22F-lMaoE
 
 ---------------------------------------------------------------------------------------------------
 
